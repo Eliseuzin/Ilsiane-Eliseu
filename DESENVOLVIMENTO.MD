@@ -24,3 +24,12 @@ Segurança do webhook: garantir a validação da assinatura nas notificações r
 
 
 Consistência de status: uma compra aprovada não deve voltar para pendente ou ser alterada indevidamente por outra notificação.
+
+
+Você pode gerar um relatório visual em HTML:
+pytest --cov=estudos --cov-report=html
+
+Depois abra: 
+htmlcov/index.html
+
+Você conseguirá visualizar os arquivos e identificar exatamente quais linhas foram executadas e quais não foram.
