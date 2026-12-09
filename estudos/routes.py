@@ -75,8 +75,15 @@ from decimal import Decimal
 
 @routes.route("/criar_pagamento", methods=["POST"])
 def criar_pagamento():
-    dados = request.get_json(silent=True) or {}
+    # - Primeiro recebemos o JSON.
+    # - Depois verificamos se ele é um dicionário.
+    # - Se não for, interrompemos a requisição com HTTP 400.
+    # - Somente depois acessamos dados.get().
+    dados = request.get_json(silent=True)
+    if not isinstance(dados, dict):
+        return {"erro": "Dados enviados em formato inválido."}, 400
     itens_carrinho = dados.get("presentes", [])
+    # fim
 
     if not isinstance(itens_carrinho, list) or not itens_carrinho:
         return {"erro": "Carrinho vazio ou inválido."}, 400
@@ -86,8 +93,19 @@ def criar_pagamento():
     valor_total = Decimal("0.00")
 
     try:
+        # inicio impedir valores boleanos, negativos, decimais, textos e valores grandes
         for item in itens_carrinho:
-            id_presente = int(item["id"])
+
+            if not isinstance(item, dict):
+                return {"erro": "Item do carrinho inválido."}, 400
+
+            id_presente = item.get("id")
+
+            if not isinstance(id_presente, int) or isinstance(id_presente, bool):
+                return {"erro": "ID do presente inválido."}, 400
+            # fim impedir valores boleanos, negativos, decimais, textos e valores grandes
+
+
             # impedir valores, como 0, negativo, valores grandes, textos, decimal e boleano
             if not isinstance(item.get("quantity"), int) or isinstance(item.get("quantity"), bool):
                 return {"erro": "Quantidade inválida."}, 400
