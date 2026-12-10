@@ -33,3 +33,23 @@ Depois abra:
 htmlcov/index.html
 
 Você conseguirá visualizar os arquivos e identificar exatamente quais linhas foram executadas e quais não foram.
+
+
+#TESTE DE FALHAS#
+Falha no Mercado Pago/PASSED
+Resposta incompleta/PASSED
+Falha ao adicionar compra/PASSED
+Falha ao adicionar item/PASSED
+Falha no commit/PASSED
+Criação de pagamento com sucesso/PASSED
+/////////////////////////////////////////
+
+#TESTE DA SEGURANCA DO WEBHOOK#
+ Requisição sem assinatura válida.
+ Assinatura adulterada.
+ Notificação com pagamento inexistente.
+ Pagamento com valor diferente da compra.
+ Notificação duplicada.
+ Pagamento aprovado e atualização correta da compra.
+
+

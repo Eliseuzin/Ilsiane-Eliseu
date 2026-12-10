@@ -33,3 +33,14 @@ def test_corpo_json_deve_ser_um_objeto(client):
 
     assert resposta.status_code == 400
 
+
+def test_item_none_no_carrinho(client):
+    resposta = client.post(
+        "/criar_pagamento",
+        json={
+            "presentes": [None]
+        }
+    )
+
+    assert resposta.status_code == 400
+
