@@ -31,13 +31,14 @@ presentes=[
         "imagem": "Varal_Tradicional_De_Teto_80cm.webp"
     },
 
-    {
+        {
         "id":5,
-        "nome":"Ventilado De Coluna Turbo 6 Pás 40cm Preto",
+        "nome":"    Espelho Decorativo",
         "descricao": "",
-        "preco": 196.99,
-        "imagem": "Ventilado_De_Coluna_Turbo_6_Pás.webp"
+        "preco": 68.99,
+        "imagem": "espelho_decorativo.webp"
     },
+
 
     {
         "id":6,
@@ -175,21 +176,19 @@ presentes=[
         "imagem": "potes.webp"
     },
 
-
     {
-        "id":24,
-        "nome":"    Espelho Decorativo",
-        "descricao": "",
-        "preco": 68.99,
-        "imagem": "espelho_decorativo.webp"
-    },
-
-    {
-        "id":25,
+        "id":23,
         "nome":"Tapete",
         "descricao": "",
         "preco": 89.99,
         "imagem": "tapete.jpg"
+    },
+        {
+        "id":24,
+        "nome":"Ventilado De Coluna Turbo 6 Pás 40cm Preto",
+        "descricao": "",
+        "preco": 196.99,
+        "imagem": "Ventilado_De_Coluna_Turbo_6_Pás.webp"
     },
 
 ]

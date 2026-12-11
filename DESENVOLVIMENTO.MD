@@ -52,4 +52,24 @@ Criação de pagamento com sucesso/PASSED
  Notificação duplicada.
  Pagamento aprovado e atualização correta da compra.
 
-
+ITENS QUE ADD Á LISTA DE PRESENTES
+Rodo
+Vassoura 
+Balde
+Pano de chão 
+Pano de limpeza 
+Talheres ✅
+Toalhas ✅
+Liquidificador ✅
+Toalha de rosto 
+Escorredor de macarrão
+Socador de alho
+Peneiras
+Ralador
+Kit de banheiro ✅
+Travessa 
+Tábua de corte ✅
+Garrafa
+Lixeira ✅
+Pa de lixo
+Cesto de lixo
