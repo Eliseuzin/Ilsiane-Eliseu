@@ -10,19 +10,26 @@ app = Flask(
 )
 
 # Configuração do banco de dados
+ambiente = os.getenv("APP_ENV", "development").lower()
 database_url = os.getenv("DATABASE_URL")
 
-# Compatibilidade com URLs antigas do PostgreSQL
-if database_url and database_url.startswith("postgres://"):
-    database_url = database_url.replace(
-        "postgres://",
-        "postgresql://",
-        1
-    )
+if ambiente == "production":
 
-app.config["SQLALCHEMY_DATABASE_URI"] = (
-    database_url or "sqlite:///casamento.db"
-)
+    if not database_url:
+        raise RuntimeError("DATABASE_URL não configurada em produção.")
+
+    # Compatibilidade com URLs antigas do PostgreSQL
+    if database_url.startswith("postgres://"):
+        database_url = database_url.replace(
+            "postgres://",
+            "postgresql://",
+            1
+        )
+
+else:
+    database_url = "sqlite:///casamento.db"
+
+app.config["SQLALCHEMY_DATABASE_URI"] = database_url
 app.config["SQLALCHEMY_TRACK_MODIFICATIONS"] = False
 
 # Inicializa o banco
