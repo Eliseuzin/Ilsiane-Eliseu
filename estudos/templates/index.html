@@ -36,12 +36,11 @@
 
     <header>Ilsiane&Eliseu</header>
     <nav>
-      <a href="#">HOME</a>
-      <a href="#">O CASAL</a>
-      <a href="#">PADRINHOS</a>
-      <a href="#">RECEPÇÃO</a>
-      <a href="#">LISTA DE PRESENTES</a>
-      <a href="">CONFIRME SUA PRESENÇA</a>
+      <a href="#homeurl">HOME</a>
+      <a href="#casalurl">O CASAL</a>
+      <a href="#padrinhosurl">PADRINHOS</a>
+      <a href="#localizacaourl">LOCAL DA CERIMÔNIA</a>
+      <a href="#listaurl">LISTA DE PRESENTES</a>
       <a href="">RECADOS</a>
     </nav>
       <main>
@@ -49,7 +48,7 @@
             <article>
                   <div id="mainimagem">
 
-                      <h1>
+                      <h1 id="homeurl">
                           Ilsiane
                           <span id="uniao">&</span>
                           Eliseu
@@ -88,14 +87,13 @@
 
                       <p class="declaracaoboasvindas">Eclesiastes 4.9-10: Melhor é serem dois do que um, porque têm melhor paga do seu trabalho. Porque se caírem, um levanta o companheiro;</p>
 
-                      <p class="declaracaoboasvindas">Ah, é importante também confirmar sua presença. Para isto contamos com sua ajuda clicando no menu “Confirme sua Presença” e preenchendo os dados necessários.</p>
 
                       <p class="declaracaoboasvindas">Aguardamos vocês no nosso grande dia!</p>
                   </div>
                   
 
                     <div class="flor_fundo_titulos"></div>
-                    <h1>O Casal</h1>
+                    <h1 id="casalurl">O Casal</h1>
 
                     <div id="nossa_foto_juntos">
                       <div id="fotos_forever_do_casal"></div>
@@ -141,7 +139,7 @@
                 </div>
                 <!-- fim fotos em slides -->
                  <div class="ramo_fundo_titulos"></div>
-                <h1>Padrinhos</h1>
+                <h1 id="padrinhosurl">Padrinhos</h1>
                 <div id="padrinhos">
                   <p class="declaracaopadrinhos">Aos nossos queridos padrinhos: Cada um de vocês são exemplos de casal que espelhamos e admiramos, por isso, é com muita alegria, carinho que desejamos partilhar com vocês toda felicidade dessa nova etapa em nossas vidas: nosso casamento!</p>
 
@@ -151,7 +149,7 @@
 
                   <section id="localizacao">
                       <div class="flor_fundo_titulos"></div>
-                      <h1>Local da Cerimônia</h1>
+                      <h1 id="localizacaourl">Local da Cerimônia</h1>
                       <br><br> 
                       <div id="imagemdaigreja">
                           <img src="{{ url_for('static', filename='img/fotodaigreja.png') }}" alt="Imagem da igreja">
@@ -183,7 +181,7 @@
 
 
                 <div class="ramo_fundo_titulos"></div>
-                <h1>Lista de Presentes</h1>
+                <h1 id="listaurl">Lista de Presentes</h1>
                 <!-- inicio presente usando a ideia original -->
                 <div id="listadepresentes">
                     <!-- inicio do produto-->
@@ -412,13 +410,13 @@
                     <!-- fim do modal(dentro do meu carrinho) -->
 
 
-                <div class="flor_fundo_titulos"></div>
+                <!-- <div class="flor_fundo_titulos"></div>
                 <h1>Confirmar presença</h1>
                 <div id="confirmarpresenca">
-                </div>
+                </div> -->
 
                 <div class="ramo_fundo_titulos"></div>
-                <h1>Deixe seu recado</h1>
+                <h1 id="recadosurl">"Foi o Senhor que fez isto, e é coisa maravilhosa aos nossos olhos."</h1>
                 <div id="recados">
 
                 </div>
