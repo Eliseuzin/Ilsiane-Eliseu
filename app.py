@@ -77,20 +77,3 @@ with app.app_context():
 
 if __name__ == "__main__":
     app.run(debug=True)
-# fim erro que deu, mas sempre dava certo, mas agora deu erro
-
-
-
-
-
-db.init_app(app)
-
-from estudos.routes import routes
-app.register_blueprint(routes)
-
-# Cria as tabelas que ainda não existem
-with app.app_context():
-    db.create_all()
-
-if __name__ == "__main__":
-    app.run(debug=True)

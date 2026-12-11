@@ -17,10 +17,10 @@ presentes=[
 
     {
         "id":3,
-        "nome":"Varal de chão",
+        "nome":"    Acendedor Plasma Usb Recarregável Para Fogão",
         "descricao": "",
-        "preco": 115.99,
-        "imagem": "Varal_De_Chão_Reforçado.webp"
+        "preco": 26.99,
+        "imagem": "Acendedor_Plasma_Usb_Recarregável_Para_Fogão.webp"
     },
 
     {
@@ -129,10 +129,10 @@ presentes=[
 
     {
         "id":17,
-        "nome":"Panela de Pressão Vapt 4,5 Litros - Brinox",
+        "nome":"Jogo 12 Potes Hermetico Vidro",
         "descricao": "",
-        "preco": 208.99,
-        "imagem": "Panela_de_Pressao_Vapt.jpg"
+        "preco": 146.99,
+        "imagem": "potes_vidros.webp"
     },
 
     {
@@ -175,13 +175,6 @@ presentes=[
         "imagem": "potes.webp"
     },
 
-    {
-        "id":23,
-        "nome":"Jogo 12 Potes Hermetico Vidro",
-        "descricao": "",
-        "preco": 146.99,
-        "imagem": "potes_vidros.webp"
-    },
 
     {
         "id":24,
@@ -197,14 +190,6 @@ presentes=[
         "descricao": "",
         "preco": 89.99,
         "imagem": "tapete.jpg"
-    },
-
-    {
-        "id":26,
-        "nome":"    Acendedor Plasma Usb Recarregável Para Fogão",
-        "descricao": "",
-        "preco": 26.99,
-        "imagem": "Acendedor_Plasma_Usb_Recarregável_Para_Fogão.webp"
     },
 
 ]
