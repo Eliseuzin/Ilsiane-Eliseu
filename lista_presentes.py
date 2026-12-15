@@ -68,8 +68,8 @@ presentes=[
         "id":9,
         "nome":"Toalha de Rosto Egitto Elegance 40 cm x 90 cm",
         "descricao": "",
-        "preco": 64.99,
-        "imagem": "Toalha_de_Rosto_egitto_elegance.jpg"
+        "preco": 38.90,
+        "imagem": "Toalhas_Rosto_Premium.webp"
     },
 
     {
@@ -183,12 +183,78 @@ presentes=[
         "preco": 89.99,
         "imagem": "tapete.jpg"
     },
-        {
+
+    {
         "id":24,
         "nome":"Ventilado De Coluna Turbo 6 Pás 40cm Preto",
         "descricao": "",
         "preco": 196.99,
         "imagem": "Ventilado_De_Coluna_Turbo_6_Pás.webp"
     },
+
+    {
+        "id":25,
+        "nome":"Rodo_Multiuso",
+        "descricao": "",
+        "preco": 29.99,
+        "imagem": "Rodo_Multiuso.webp"
+    },
+
+    {
+        "id":26,
+        "nome":"Vassoura e Pá de Lixo",
+        "descricao": "",
+        "preco": 43.99,
+        "imagem": "Vassoura_e_Pá.webp"
+    },
+
+    {
+        "id":27,
+        "nome":"Balde Dobrável Cinza 10l",
+        "descricao": "",
+        "preco": 49.99,
+        "imagem": "Balde_Dobrável.webp"
+    },
+
+    {
+        "id":28,
+        "nome":"Panos Chão Grande Microfibra",
+        "descricao": "",
+        "preco": 37.99,
+        "imagem": "Panos_de_Chao_Microfibra.webp"
+    },
+
+    {
+        "id":29,
+        "nome":"Panos de limpeza Microfibra",
+        "descricao": "",
+        "preco": 25.90,
+        "imagem": "Panos_Limpeza_Celeste.webp"
+    },
+
+    {
+        "id":30,
+        "nome":"Kit 3 Escorredores Inox",
+        "descricao": "",
+        "preco": 60.74,
+        "imagem": "Escorredores.webp"
+    },
+
+    {
+        "id":31,
+        "nome":"Kit 3 Escorredores Inox",
+        "descricao": "",
+        "preco": 60.74,
+        "imagem": "Escorredores.webp"
+    },
+
+    {
+        "id":32,
+        "nome":"Socador de Alho",
+        "descricao": "",
+        "preco": 48.90,
+        "imagem": "Socador_de_Alho.webp"
+    },
+
 
 ]

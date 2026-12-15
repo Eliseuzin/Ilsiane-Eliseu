@@ -53,17 +53,17 @@ Criação de pagamento com sucesso/PASSED
  Pagamento aprovado e atualização correta da compra.
 
 ITENS QUE ADD Á LISTA DE PRESENTES
-Rodo
-Vassoura 
-Balde
-Pano de chão 
-Pano de limpeza 
+Rodo ✅
+Vassoura ✅
+Balde ✅
+Pano de chão ✅
+Pano de limpeza ✅
 Talheres ✅
 Toalhas ✅
 Liquidificador ✅
-Toalha de rosto 
-Escorredor de macarrão
-Socador de alho
+Toalha de rosto ✅
+Escorredor de macarrão ✅
+Socador de alho ✅
 Peneiras
 Ralador
 Kit de banheiro ✅

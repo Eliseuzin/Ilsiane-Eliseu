@@ -239,13 +239,12 @@ main > div {
 #fotos_forever_do_casal{
     width: 250px;
     height: 250px;
-    background-image: url("../img/slides/slide1.jpeg");
+    background-image: url("../img/slides/pre_wedding2.jpeg");
     background-color: var(--cor4);
     background-position: center 45%;
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
-
     border-radius: 50%;
 
 }
