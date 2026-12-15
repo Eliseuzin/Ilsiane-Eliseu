@@ -1,0 +1,225 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+
+    background:
+        radial-gradient(circle at top left, #cad1b9 0%, transparent 45%),
+        radial-gradient(circle at bottom right, #968e81 0%, transparent 45%),
+        #bebcb2;
+
+    font-family: 'Montserrat', sans-serif;
+    color: #4c5749;
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+    position: relative;
+    overflow: hidden;
+
+    background: rgba(255, 255, 255, 0.88);
+    border: 1px solid #e7dfcb;
+    border-radius: 5px;
+
+    padding: 65px 35px;
+    text-align: center;
+
+    box-shadow: 0 15px 50px rgba(75, 84, 65, 0.09);
+}
+
+/* Detalhes decorativos */
+
+.container::before,
+.container::after {
+    content: "❀";
+    position: absolute;
+    color: #c5b58c;
+    opacity: 0.22;
+    font-size: 100px;
+    pointer-events: none;
+}
+
+.container::before {
+    top: -25px;
+    left: -15px;
+}
+
+.container::after {
+    bottom: -35px;
+    right: -15px;
+}
+
+.subtitulo {
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #9b906e;
+    margin-bottom: 20px;
+}
+
+.nomes {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(43px, 9vw, 65px);
+    font-weight: normal;
+    color: #78866b;
+    margin-bottom: 10px;
+}
+
+.divisor {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px auto 30px;
+}
+
+.divisor span {
+    width: 65px;
+    height: 1px;
+    background: #d6c9a8;
+}
+
+.divisor i {
+    color: #b89b63;
+    font-size: 17px;
+    font-style: normal;
+}
+
+/* Ícone de confirmação */
+
+.icone-sucesso {
+    width: 105px;
+    height: 105px;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 25px;
+
+    background: #edf2e8;
+    border: 1px solid #d9e3d0;
+    box-shadow: 0 5px 20px rgba(102, 126, 87, 0.10);
+
+    animation: aparecer 0.8s ease;
+}
+
+.icone-sucesso svg {
+    width: 48px;
+    height: 48px;
+    stroke: #788f6b;
+    stroke-width: 2.5;
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(25px, 5vw, 34px);
+    font-weight: 500;
+    color: #52634d;
+    margin-bottom: 18px;
+}
+
+.mensagem {
+    max-width: 440px;
+    margin: 0 auto;
+
+    font-size: 14px;
+    line-height: 1.9;
+    font-weight: 300;
+    color: #77796f;
+}
+
+.mensagem strong {
+    color: #75866a;
+    font-weight: 600;
+}
+
+.agradecimento {
+    font-family: 'Great Vibes', cursive;
+    font-size: 33px;
+    color: #aa9669;
+    margin: 30px 0;
+}
+
+.botao {
+    display: inline-block;
+    position: relative;
+    z-index: 1;
+
+    padding: 16px 30px;
+
+    background: #78866b;
+    color: white;
+    text-decoration: none;
+
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+
+    border: 1px solid #78866b;
+    border-radius: 3px;
+
+    transition: all 0.3s ease;
+}
+
+.botao:hover {
+    background: #5d7053;
+    border-color: #5d7053;
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(82, 99, 77, 0.2);
+}
+
+.rodape {
+    margin-top: 35px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #a49b84;
+    text-transform: uppercase;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: scale(0.7);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 50px 22px;
+    }
+
+    .subtitulo {
+        font-size: 9px;
+        letter-spacing: 3px;
+    }
+
+    .mensagem {
+        font-size: 13px;
+    }
+
+    .botao {
+        padding: 15px 20px;
+        font-size: 10px;
+    }
+}
