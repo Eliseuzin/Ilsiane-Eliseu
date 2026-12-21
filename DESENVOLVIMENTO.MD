@@ -64,12 +64,12 @@ Liquidificador ✅
 Toalha de rosto ✅
 Escorredor de macarrão ✅
 Socador de alho ✅
-Peneiras
-Ralador
+Peneiras ✅
+Ralador ✅
 Kit de banheiro ✅
-Travessa 
+Travessa ✅
 Tábua de corte ✅
-Garrafa
+Garrafa ✅
 Lixeira ✅
-Pa de lixo
+Pa de lixo ✅
 Cesto de lixo
