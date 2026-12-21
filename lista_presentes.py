@@ -33,7 +33,7 @@ presentes=[
 
         {
         "id":5,
-        "nome":"    Espelho Decorativo",
+        "nome":"Espelho Decorativo",
         "descricao": "",
         "preco": 68.99,
         "imagem": "espelho_decorativo.webp"
@@ -50,7 +50,7 @@ presentes=[
 
     {
         "id":7,
-        "nome":"Lixeira para cozinha",
+        "nome":"Lixeira para cozinha Inox",
         "descricao": "",
         "preco": 69.99,
         "imagem": "lixeira-para-cozinha-5-litros.jpg"
@@ -194,7 +194,7 @@ presentes=[
 
     {
         "id":25,
-        "nome":"Rodo_Multiuso",
+        "nome":"Rodo Multiuso",
         "descricao": "",
         "preco": 29.99,
         "imagem": "Rodo_Multiuso.webp"
@@ -254,6 +254,38 @@ presentes=[
         "descricao": "",
         "preco": 48.90,
         "imagem": "Socador_de_Alho.webp"
+    },
+
+    {
+        "id":33,
+        "nome":"Peneira para cozinha",
+        "descricao": "",
+        "preco": 20.80,
+        "imagem": "peneira_cozinha.webp"
+    },
+
+    {
+        "id":34,
+        "nome":"Ralador para cozinha",
+        "descricao": "",
+        "preco": 23.18,
+        "imagem": "ralador.webp"
+    },
+
+    {
+        "id":35,
+        "nome":"Garrafas de Vidro",
+        "descricao": "",
+        "preco": 28.90,
+        "imagem": "garrafas_cozinha.webp"
+    },
+
+    {
+        "id":36,
+        "nome":"Lixeira para o banheiro Inox",
+        "descricao": "",
+        "preco": 69.99,
+        "imagem": "lixeira-para-cozinha-5-litros.jpg"
     },
 
 
