@@ -257,23 +257,25 @@ def criar_pagamento():
 
 # fim integração com o Mercado Pago
 
-# inicio rotas de sucesso, falha e pendente do pagamento
 
-@routes.route("/pagamento/sucesso")
+# Rotas de retorno do Mercado Pago
+
+@routes.route("/pagamento/sucesso", methods=["GET"])
 def pagamento_sucesso():
-    return render_template("pagamento/sucesso.html")
+    return render_template("pagamento/sucesso.html"), 200
 
 
-@routes.route("/pagamento/pendente")
+@routes.route("/pagamento/pendente", methods=["GET"])
 def pagamento_pendente():
-    return render_template("pagamento/pendente.html")
+    return render_template("pagamento/pendente.html"), 200
 
 
-@routes.route("/pagamento/falha")
+@routes.route("/pagamento/falha", methods=["GET"])
 def pagamento_falha():
-    return render_template("pagamento/falha.html")
+    return render_template("pagamento/falha.html"), 200
 
-# fim rotas de sucesso, falha e pendente do pagamento
+# Fim das rotas de retorno
+
 
 
 from flask import request, jsonify

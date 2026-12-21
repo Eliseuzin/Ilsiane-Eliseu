@@ -2,19 +2,41 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <title>Pagamento realizado</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Falha no pagamento</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/pagamento_falha.css') }}">
+
+
 </head>
 
 <body>
 
-    <h1>Pagamento realizado com sucesso! ❤️</h1>
+    <div class="container">
 
-    <p>
-        Muito obrigado por fazer parte desse momento
-        tão especial para nós.
-    </p>
+        <div class="icone">✕</div>
 
-    <a href="/">Voltar para a lista de presentes</a>
+        <h1>Não foi possível concluir o pagamento</h1>
+
+        <p>
+            Parece que ocorreu um problema durante
+            o processamento do seu pagamento.
+        </p>
+
+        <div class="aviso">
+            Não se preocupe! Sua contribuição ainda não foi confirmada.
+            Você pode voltar à lista de presentes e tentar novamente.
+        </div>
+
+        <p>
+            Agradecemos muito pelo carinho e por fazer parte
+            desse momento tão especial para nós! ❤️
+        </p>
+
+        <a href="/" class="botao">
+            Voltar para a lista de presentes
+        </a>
+
+    </div>
 
 </body>
 </html>
