@@ -116,7 +116,7 @@ presentes=[
         "id":15,
         "nome":"Faqueiro",
         "descricao": "",
-        "preco": 158.99,
+        "preco": 0.99,
         "imagem": "faqueiro-em-aco-inoxidavel-75-pecas.jpg"
     },
 
@@ -220,7 +220,7 @@ presentes=[
         "id":28,
         "nome":"Panos Chão Grande Microfibra",
         "descricao": "",
-        "preco": 37.99,
+        "preco": 0.99,
         "imagem": "Panos_de_Chao_Microfibra.webp"
     },
 
@@ -284,7 +284,7 @@ presentes=[
         "id":36,
         "nome":"Lixeira para o banheiro Inox",
         "descricao": "",
-        "preco": 69.99,
+        "preco": 0.99,
         "imagem": "lixeira-para-cozinha-5-litros.jpg"
     },
 
