@@ -31,7 +31,7 @@ PresentesGeral.addEventListener("click", (event) => {
   console.log("clicou no botão de adicionar ao carrinho");
   const parentButtom = event.target.closest(".addcart");
   if (parentButtom) {
-    const id = parentButtom.getAttribute("data-id");
+    const id = Number(parentButtom.getAttribute("data-id"));
     const name = parentButtom.getAttribute("data-name");
     const price = parseFloat(parentButtom.getAttribute("data-price"));
     addinmycar(id, name, price);
@@ -157,7 +157,7 @@ function removeritens(name) {
 
 
 botaoPresentear.addEventListener("click", async () => {
-
+    // preciso mudar o aviso de carrinho vazio aqui, pelo boostrapp
     if (listPresentes.length === 0) {
         alert("Adicione pelo menos um presente ao carrinho.");
         return;
@@ -174,7 +174,6 @@ botaoPresentear.addEventListener("click", async () => {
                 presentes: listPresentes
             })
         });
-
         const dados = await resposta.json();
 
         if (!resposta.ok) {

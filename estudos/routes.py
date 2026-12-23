@@ -79,7 +79,6 @@ def criar_pagamento():
     # - Depois verificamos se ele é um dicionário.
     # - Se não for, interrompemos a requisição com HTTP 400.
     # - Somente depois acessamos dados.get().
-    print("========== ENTROU NA ROTA criar_pagamento ==========")
     dados = request.get_json(silent=True)
     if not isinstance(dados, dict):
         return {"erro": "Dados enviados em formato inválido."}, 400
@@ -92,7 +91,6 @@ def criar_pagamento():
     itens_mp = []
     itens_banco = []
     valor_total = Decimal("0.00")
-    print("==========passou do primeiro teste==========")
 
     try:
         # inicio impedir valores boleanos, negativos, decimais, textos e valores grandes
@@ -166,7 +164,6 @@ def criar_pagamento():
     
     except (KeyError, TypeError, ValueError, ArithmeticError):
         return {"erro": "Os dados dos presentes são inválidos."}, 400
-    print("==========passou do segundo teste==========")
     try:
         # Cria a compra no banco.
         compra = Compra(
@@ -218,7 +215,7 @@ def criar_pagamento():
                 resposta_mp.get("status")
             )
             return {
-                "erro": "Não foi possível iniciar o pagamento."
+                "erro": "Não foi possível iniciar o pagamento, tente mais tarde."
             }, 502
 
         preference = resposta_mp.get("response", {})
