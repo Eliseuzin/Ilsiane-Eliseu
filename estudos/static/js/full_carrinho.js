@@ -159,7 +159,17 @@ function removeritens(name) {
 botaoPresentear.addEventListener("click", async () => {
     // preciso mudar o aviso de carrinho vazio aqui, pelo boostrapp
     if (listPresentes.length === 0) {
-        alert("Adicione pelo menos um presente ao carrinho.");
+      Toastify({
+        text: "Adicione pelo menos um presente ao carrinho.",
+        duration: 4000,
+        close: true,
+        gravity: "top",
+        position:"left",
+        stopOnFocus: true,
+        style:{
+          background: "linear-gradient(to right,rgba(255, 0, 0, 0.13),rgb(255, 0, 0))"
+        },
+      }).showToast();
         return;
     }
 
