@@ -31,7 +31,7 @@ presentes=[
         "imagem": "Varal_Tradicional_De_Teto_80cm.webp"
     },
 
-        {
+    {
         "id":5,
         "nome":"Espelho Decorativo",
         "descricao": "",
@@ -242,10 +242,10 @@ presentes=[
 
     {
         "id":31,
-        "nome":"Kit 3 Escorredores Inox",
+        "nome":"Expremedor de laranja",
         "descricao": "",
-        "preco": 60.74,
-        "imagem": "Escorredores.webp"
+        "preco": 62.72,
+        "imagem": "Espremedor_laranjas.webp"
     },
 
     {
