@@ -191,9 +191,9 @@ def criar_pagamento():
             "external_reference": compra.referencia,
 
             "back_urls": {
-                "success": f"{BASE_URL}/pagamento/sucesso",
-                "pending": f"{BASE_URL}/pagamento/pendente",
-                "failure": f"{BASE_URL}/pagamento/falha",
+                "success": f"{BASE_URL}/pagamento/sucesso?referencia={compra.referencia}",
+                "pending": f"{BASE_URL}/pagamento/pendente?referencia={compra.referencia}",
+                "failure": f"{BASE_URL}/pagamento/falha?referencia={compra.referencia}",
             },
 
             "auto_return": "approved",
@@ -261,19 +261,75 @@ def criar_pagamento():
 
 @routes.route("/pagamento/sucesso", methods=["GET"])
 def pagamento_sucesso():
-    return render_template("pagamento/sucesso.html"), 200
+
+    referencia = request.args.get("referencia")
+
+    compra = Compra.query.filter_by(
+        referencia=referencia
+    ).first() if referencia else None
+
+    if compra is None:
+        return render_template("pagamento/pendente.html"), 200
+
+    if compra.status == "approved":
+        return render_template("pagamento/sucesso.html"), 200
+
+    if compra.status in ("pending", "in_process"):
+        return render_template("pagamento/pendente.html"), 200
+
+    return render_template("pagamento/falha.html"), 200
 
 
 @routes.route("/pagamento/pendente", methods=["GET"])
 def pagamento_pendente():
+
+    referencia = request.args.get("referencia")
+
+    compra = Compra.query.filter_by(
+        referencia=referencia
+    ).first() if referencia else None
+
+    if compra and compra.status == "approved":
+        return render_template("pagamento/sucesso.html"), 200
+
     return render_template("pagamento/pendente.html"), 200
 
 
 @routes.route("/pagamento/falha", methods=["GET"])
 def pagamento_falha():
+
+    referencia = request.args.get("referencia")
+
+    compra = Compra.query.filter_by(
+        referencia=referencia
+    ).first() if referencia else None
+
+    if compra and compra.status == "approved":
+        return render_template("pagamento/sucesso.html"), 200
+
     return render_template("pagamento/falha.html"), 200
 
 # Fim das rotas de retorno
+
+
+
+# inicio rota para consultar status do pagamento
+@routes.route("/pagamento/status/<referencia>", methods=["GET"])
+def consultar_status_pagamento(referencia):
+
+    compra = Compra.query.filter_by(
+        referencia=referencia
+    ).first()
+
+    if compra is None:
+        return jsonify({
+            "status": "nao_encontrado"
+        }), 404
+
+    return jsonify({
+        "status": compra.status
+    }), 200
+# fim rota para consultar status do pagamento
 
 
 

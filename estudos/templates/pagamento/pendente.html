@@ -41,6 +41,57 @@
         </a>
 
     </div>
+     <!-- fazer a consulta de status direcioanmento automaticamente -->
+    <script>
+        const referencia = new URLSearchParams(
+            window.location.search
+        ).get("referencia");
+
+        if (referencia) {
+
+            const consultarPagamento = async () => {
+
+                try {
+
+                    const resposta = await fetch(
+                        `/pagamento/status/${encodeURIComponent(referencia)}`
+                    );
+
+                    if (!resposta.ok) {
+                        return;
+                    }
+
+                    const dados = await resposta.json();
+
+                    if (dados.status === "approved") {
+
+                        window.location.replace(
+                            `/pagamento/sucesso?referencia=${encodeURIComponent(referencia)}`
+                        );
+
+                    } else if (
+                        ["rejected", "cancelled", "refunded", "charged_back"].includes(dados.status)
+                    ) {
+
+                        window.location.replace(
+                            `/pagamento/falha?referencia=${encodeURIComponent(referencia)}`
+                        );
+
+                    }
+
+                } catch (erro) {
+                    console.error(
+                        "Erro ao consultar pagamento:",
+                        erro
+                    );
+                }
+            };
+
+            consultarPagamento();
+
+            setInterval(consultarPagamento, 5000);
+        }
+</script>
 
 </body>
 </html>
